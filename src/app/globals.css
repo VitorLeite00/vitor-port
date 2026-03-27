@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+/* ===== Custom Theme Variables ===== */
+:root {
+  --background: #f8f9fa;
+  --foreground: #1a1a2e;
+  --card-bg: #ffffff;
+  --card-border: #e2e8f0;
+  --accent: #6c63ff;
+  --accent-hover: #5a52d5;
+  --accent-light: rgba(108, 99, 255, 0.1);
+  --muted: #64748b;
+  --muted-light: #94a3b8;
+  --section-alt: #f1f5f9;
+  --input-bg: #ffffff;
+  --input-border: #cbd5e1;
+  --nav-bg: rgba(248, 249, 250, 0.8);
+  --skill-bg: #f1f5f9;
+  --tag-bg: #ede9fe;
+  --tag-text: #6c63ff;
+  --gradient-start: #6c63ff;
+  --gradient-end: #a78bfa;
+  --shadow-color: rgba(0, 0, 0, 0.08);
+  --shadow-lg: rgba(0, 0, 0, 0.12);
+}
+
+.dark {
+  --background: #0f0f1a;
+  --foreground: #e4e4e7;
+  --card-bg: #1a1a2e;
+  --card-border: #2d2d44;
+  --accent: #818cf8;
+  --accent-hover: #6c63ff;
+  --accent-light: rgba(129, 140, 248, 0.1);
+  --muted: #a1a1aa;
+  --muted-light: #71717a;
+  --section-alt: #16162a;
+  --input-bg: #1a1a2e;
+  --input-border: #2d2d44;
+  --nav-bg: rgba(15, 15, 26, 0.85);
+  --skill-bg: #1e1e35;
+  --tag-bg: rgba(129, 140, 248, 0.15);
+  --tag-text: #a78bfa;
+  --gradient-start: #818cf8;
+  --gradient-end: #c4b5fd;
+  --shadow-color: rgba(0, 0, 0, 0.3);
+  --shadow-lg: rgba(0, 0, 0, 0.5);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card-bg: var(--card-bg);
+  --color-card-border: var(--card-border);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-light: var(--accent-light);
+  --color-muted: var(--muted);
+  --color-muted-light: var(--muted-light);
+  --color-section-alt: var(--section-alt);
+  --color-input-bg: var(--input-bg);
+  --color-input-border: var(--input-border);
+  --color-nav-bg: var(--nav-bg);
+  --color-skill-bg: var(--skill-bg);
+  --color-tag-bg: var(--tag-bg);
+  --color-tag-text: var(--tag-text);
+  --color-gradient-start: var(--gradient-start);
+  --color-gradient-end: var(--gradient-end);
+  --color-shadow-color: var(--shadow-color);
+  --color-shadow-lg: var(--shadow-lg);
+  --font-sans: var(--font-inter);
+  --font-heading: var(--font-outfit);
+}
+
+/* ===== Global Styles ===== */
+* {
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ===== Scrollbar ===== */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--muted-light);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--muted);
+}
+
+/* ===== Selection ===== */
+::selection {
+  background-color: var(--accent);
+  color: #ffffff;
+}
